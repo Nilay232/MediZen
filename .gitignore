@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+.env
+.venv
+*.log
+db.sqlite3
+/media/
+/static/
+
+# Django
+*.pot
+*.pyc
+local_settings.py
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# PostgreSQL
+*.pgdata
+
+# React Native / Node
+node_modules/
+npm-debug.log
+yarn-error.log
+.expo/
+dist/
+build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# React Native CLI / Metro
+metro.config.js.local
+.haste-map.json
+.nyc_output
+.coverage
+.coverage.*
+.flowconfig
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# Docker
+*.pid
